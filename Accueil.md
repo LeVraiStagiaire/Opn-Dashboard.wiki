@@ -10,5 +10,5 @@
 - Accueillir la communauté de développeurs pour créer des widgets et contribuer au projet
 
 ## Liens utiles
-- [Dépôt GitHub](https://github.com/ton-compte/opn-dashboard)
-- [Contributing](https://github.com/ton-compte/opn-dashboard/blob/main/CONTRIBUTING.md)
+- [Dépôt GitHub](https://github.com/LeVraiStagiaire/Opn-Dashboard)
+- [Contributing](https://github.com/LeVraiStagiaire/Opn-Dashboard/blob/main/CONTRIBUTING.md)
