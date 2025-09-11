@@ -6,12 +6,14 @@
 3. Optionnel : utiliser un serveur local (ex: `Live Server` dans VSCode).
 
 ## Configuration du tableau de bord
-- Ajouter/Supprimer des widgets via l’interface.
-- Modifier l’apparence : thèmes, couleurs, tailles de widget.
-- Déplacer les widgets pour les réorganiser.
+Pour organiser votre tableau de bord, vous devez créer un dossier `config` à la racine du site et y créer les deux fichiers suivants :
+- `settings.json` pour y stocker les paramètres du tableau de bord
+- `layout.json` pour y indiquer les widgets à placer
+
+Pour plus d'informations sur la configuration, rendez-vous sur la page [Fichiers de configuration](#)
 
 ## Widgets intégrés
-- **Horloge** : Affiche l’heure locale
+- **Horloge** : Affiche l’heure locale sous forme digitale ou analogique
 - **Météo** : Affiche la température et la météo actuelle
 - **Calendrier** : Affiche la date et les prochains événements
 - **Autres** : widgets divers fournis dans `/widgets`
