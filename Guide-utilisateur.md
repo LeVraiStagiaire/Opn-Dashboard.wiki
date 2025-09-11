@@ -10,7 +10,7 @@ Pour organiser votre tableau de bord, vous devez créer un dossier `config` à l
 - `settings.json` pour y stocker les paramètres du tableau de bord
 - `layout.json` pour y indiquer les widgets à placer
 
-Pour plus d'informations sur la configuration, rendez-vous sur la page [Fichiers de configuration](#)
+Pour plus d'informations sur la configuration, rendez-vous sur la page [Fichiers de configuration](https://github.com/LeVraiStagiaire/Opn-Dashboard/wiki/Fichiers-de-configuration)
 
 ## Widgets intégrés
 - **Horloge** : Affiche l’heure locale sous forme digitale ou analogique
